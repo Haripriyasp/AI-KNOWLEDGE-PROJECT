@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register | AI Knowledge Recommendation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body{
+            margin:0;
+            font-family:Arial, sans-serif;
+            background: linear-gradient(to right, #1e3c72, #2a5298);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+
+        .card{
+            background:white;
+            padding:35px;
+            width:360px;
+            border-radius:12px;
+            box-shadow:0 10px 25px rgba(0,0,0,0.25);
+        }
+
+        h2{
+            text-align:center;
+            margin-bottom:20px;
+            color:#198754;
+        }
+
+        input{
+            width:100%;
+            padding:12px;
+            margin:10px 0;
+            border-radius:6px;
+            border:1px solid #ccc;
+            font-size:14px;
+        }
+
+        input:focus{
+            outline:none;
+            border:1px solid #198754;
+        }
+
+        button{
+            width:100%;
+            padding:12px;
+            background:#198754;
+            color:white;
+            border:none;
+            border-radius:6px;
+            cursor:pointer;
+            font-weight:bold;
+            font-size:15px;
+            transition:0.3s;
+        }
+
+        button:hover{
+            background:#146c43;
+        }
+
+        .error{
+            color:red;
+            text-align:center;
+            margin-bottom:10px;
+            font-size:14px;
+        }
+
+        a{
+            display:block;
+            text-align:center;
+            margin-top:15px;
+            text-decoration:none;
+            color:#0d6efd;
+            font-size:14px;
+        }
+
+        a:hover{
+            text-decoration:underline;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+    <h2>Create Account</h2>
+
+    {% if error %}
+        <div class="error">{{ error }}</div>
+    {% endif %}
+
+    <form method="post">
+        <input type="text" name="username" placeholder="Choose Username" required>
+        <input type="password" name="password" placeholder="Create Password" required>
+        <button type="submit">Register</button>
+    </form>
+
+    <a href="/">Already have an account? Login</a>
+</div>
+
+</body>
+</html>
